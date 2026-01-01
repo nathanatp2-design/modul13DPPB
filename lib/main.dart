@@ -21,7 +21,7 @@ void main() async {
 
   HttpOverrides.global = CustomHttpOverrides();
   
-const baseUrl = 'http://192.168.1.52:8000/api';// Ganti dengan URL API Laravel Anda
+const baseUrl = 'http://10.112.59.27:8000/api';// Ganti dengan URL API Laravel Anda
 
   final authStorage = AuthStorage();
   final token = await authStorage.getToken();
